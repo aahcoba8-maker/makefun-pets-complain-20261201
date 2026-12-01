@@ -1,6 +1,8 @@
 # Pets Complain: One Line, One Laugh
 
-[![make.fun bounty](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+![badge](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)
+![rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/aahcoba8-maker/makefun-pets-complain-20261201/rank.svg)
+![reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/aahcoba8-maker/makefun-pets-complain-20261201/reward.svg)
 
 Entry for the make.fun bounty
 [Pets Complain: One Line, One Laugh](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
